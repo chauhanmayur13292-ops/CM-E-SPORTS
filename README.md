@@ -2,5 +2,5 @@
 
 Official CM E-SPORTS APK Download Page.
 
-Latest Version: 1.2
-Build: 3
+Latest Version: 1.6
+Build: 7
